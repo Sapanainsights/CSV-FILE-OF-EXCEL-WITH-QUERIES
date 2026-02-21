@@ -11,8 +11,6 @@ CREATE TABLE sales (
     City VARCHAR(50),
     Total_Sales INT
 );
-
-TRUNCATE TABLE sales;
 SELECT COUNT(*) FROM sales;
 SELECT * FROM  sales;
 
